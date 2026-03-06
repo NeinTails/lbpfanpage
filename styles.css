@@ -1,0 +1,208 @@
+@font-face {
+  font-family: 'MM-Paper';
+  src: url('./fonts/MM-Paper-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito';
+  src: url('./fonts/Nunito-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+    font-family: 'Nunito';
+}
+
+ul {
+    font-size: 16px;
+    list-style-type: none;
+    display: flex;
+    gap:1vw;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+div {
+    font-size: 18px;
+}
+
+button {
+    background-color: #386641;
+    border: solid #386641;
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 10px 30px;
+    width: fit-content;
+    height:50px;
+}
+
+strong {
+    font-weight: 900;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+.header,
+.footer {
+    background-color: #386641;
+    color: white;
+    display: flex;
+}
+
+.header {
+    justify-content: space-between;
+    padding: 0px 40px;
+}
+
+.logo {
+    font-size: 28px;
+    font-family: 'MM-Paper';
+
+}
+
+
+.first-section {
+    background-color: #6a994e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+    gap: 20px;
+}
+
+#site-intro {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap:24px;
+    max-width: 560px;
+    text-align: justify;
+}
+
+.main-image {
+    display: flex;
+    flex:1;
+    background-color: black;
+    width:20vw;
+    height:auto;
+}
+
+.main-text {
+    font-family: 'MM-Paper';
+    font-size: 48px;
+    color: white;
+    font-weight: 900;
+}
+
+.secondary-text {
+    color: rgb(238, 238, 238);
+    font-size: 18px;
+    font-weight: 200;
+}
+
+.second-section {
+    display: flex;
+    flex-direction: column;
+    background-color: #f2e8cf;
+    color:black;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.images-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 20px;
+    gap:60px;
+}
+
+img {
+    border: solid black;
+    width:150px;
+    height:150px;
+    border-radius:8px;
+}
+
+.info-text {
+        font-family: 'MM-Paper';
+
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+
+}
+
+.info {
+    max-width: 150px;
+    text-align: center;
+}
+
+.third-section {
+    display: flex;
+    flex: auto;
+    flex-direction: column;
+    align-items: center;
+    padding:100px;
+    background-color: #6a994e;
+    margin: auto;
+}
+
+.quote {
+    display: flex;
+    color: white;
+    font-size: 30px;
+    weight: 300;
+}
+
+.author {
+    display: flex;
+    align-self: flex-end;
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.fourth-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #a7c957;
+    padding: 50px;
+}
+
+.long-bar {
+    display: flex;
+    flex: 1;
+    background-color:#6a994e;
+    font-weight: 800;
+    border-radius: 12px;
+    align-items: center;
+    gap: 50px;
+    max-width: 1000px;
+    padding: 20px 50px;
+    color: white;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    padding:25px;
+}
+
+.footer-text {
+    text-align: center;
+}
+
