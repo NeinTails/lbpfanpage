@@ -1,3 +1,10 @@
+:root {
+    --dark-green: #386641;
+    --mid-green: #6a994e;
+    --light-green: #a7c957;
+    --cream: #f2e8cf;
+}
+
 @font-face {
   font-family: 'MM-Paper';
   src: url('./fonts/MM-Paper-Regular.woff2') format('woff2');
@@ -33,14 +40,14 @@ div {
     font-size: 18px;
 }
 
-button {
-    background-color: #386641;
-    border: solid #386641;
+.button {
+    background-color: var(--dark-green);
+    border: solid var(--dark-green);
     font-weight: 700;
     border-radius: 8px;
     padding: 10px 30px;
     width: fit-content;
-    height:50px;
+    height:auto;
 }
 
 strong {
@@ -54,7 +61,7 @@ body {
 
 .header,
 .footer {
-    background-color: #386641;
+    background-color: var(--dark-green);
     color: white;
     display: flex;
 }
@@ -72,7 +79,7 @@ body {
 
 
 .first-section {
-    background-color: #6a994e;
+    background-color: var(--mid-green);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -114,7 +121,7 @@ body {
 .second-section {
     display: flex;
     flex-direction: column;
-    background-color: #f2e8cf;
+    background-color: var(--cream);
     color:black;
     align-items: center;
     padding: 20px;
@@ -156,7 +163,7 @@ img {
     flex-direction: column;
     align-items: center;
     padding:100px;
-    background-color: #6a994e;
+    background-color: var(--mid-green);
     margin: auto;
 }
 
@@ -164,7 +171,7 @@ img {
     display: flex;
     color: white;
     font-size: 30px;
-    weight: 300;
+    font-weight: 300;
 }
 
 .author {
@@ -179,14 +186,14 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #a7c957;
+    background-color: var(--light-green);
     padding: 50px;
 }
 
 .long-bar {
     display: flex;
     flex: 1;
-    background-color:#6a994e;
+    background-color:var(--mid-green);
     font-weight: 800;
     border-radius: 12px;
     align-items: center;
